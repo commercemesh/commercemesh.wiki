@@ -13,3 +13,17 @@ CMP lets any brand, agent, or service node exchange products, payments, trust si
 
 Each need is a node. Implement one, many, or plug into someone else’s.
 
+### Why a Protocol?
+Autonomous shopping agents are replacing “scroll & tap” with **delegate & receive**. Closed platforms can’t meet this shift—they gate discovery, bloat CAC, and dictate fees. CMP turns commerce into a composable network, so builders own their data and swap services freely.
+
+### Four Core Nodes at a Glance
+| Node | What It Does | Run By | Real-World Analogy |
+|------|--------------|--------|--------------------|
+| **Discover** | Live product, price, inventory search. | Catalog aggregators, brands, vertical marketplaces. | Google Search **for inventory** |
+| **Trust** | Verifiable ratings, compliance, provenance. | KYC vendors, rating agencies, cert bodies. | Trustpilot × Verisign |
+| **Transact** | Order, payment, tax, escrow APIs. | PSPs, banks, fintechs, merchants. | Stripe Checkout **without UI** |
+| **Fulfill** | Shipping, tracking, reverse logistics hooks. | 3PLs, carriers, WMS platforms. | ShipEngine/Shippo **as a protocol** |
+
+> **Registries ≠ Nodes.** They’re public directories that tell agents *where* to find compliant nodes and *which* ones to trust.
+
+---
