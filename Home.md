@@ -26,4 +26,12 @@ Autonomous shopping agents are replacing “scroll & tap” with **delegate & re
 
 > **Registries ≠ Nodes.** They’re public directories that tell agents *where* to find compliant nodes and *which* ones to trust.
 
----
+Get Involved
+
+⭐ Star the repo to follow updates.
+
+🐛 Open an issue for bugs or ideas.
+
+🤝 Join [Discord](https://discord.com/invite/Ch9QGzZN) to meet other builders.
+
+Commerce is no longer a platform. It’s a mesh—hack on it with us.
