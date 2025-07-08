@@ -56,3 +56,12 @@ flowchart LR
 ### 5 ▪ Contributing
 Read the [spec](https://github.com/commercemesh/commercemesh/tree/main/spec/discovery/v0.1) → open an Issue if you spot gaps.
 Implement a custom discovery node, open a PR to add your node to the discovery registry
+
+### 6 ▪ Next Steps
+⭐ Star the repo if you find the spec useful.
+
+🗣 Join our Discord → #discovery-node for architecture chat.
+
+📝 Add your node to registry/discovery-nodes.json.
+
+Let’s make discovery autonomous, open, and programmable.
